@@ -1,8 +1,12 @@
+
 const CLIENT_ID = import.meta.env.VITE_SPOTIFY_CLIENT_ID;
 
 const REDIRECT_URI =
   import.meta.env.VITE_SPOTIFY_REDIRECT_URI ||
-  'http://127.0.0.1:5173/callback';
+  (import.meta.env.PROD
+    ? 'https://study-spark-app-frontend.vercel.app/callback'
+    : 'http://127.0.0.1:5173/callback');
+
 
 const AUTH_ENDPOINT = 'https://accounts.spotify.com/authorize';
 const TOKEN_ENDPOINT = 'https://accounts.spotify.com/api/token';

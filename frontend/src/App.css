@@ -4635,3 +4635,735 @@ html, body, #root { background: #090f35; }
   font-weight: 700 !important;
   padding: 11px 18px !important;
 }
+
+
+/* ==================================================
+   STUDY MUSIC: LIGHT MODE DARK GLASS OVERRIDE
+   Keep dark mode unchanged.
+   ================================================== */
+
+/* Match the Prediction History gradient */
+.app-shell[data-theme="light"] .study-music-section .popular-music,
+.app-shell[data-theme="light"] .study-music-section .study-player {
+  color: #f5f3ff !important;
+  background:
+    radial-gradient(ellipse at 0% 0%, rgba(35, 156, 184, .24), transparent 45%),
+    radial-gradient(ellipse at 100% 20%, rgba(115, 77, 210, .25), transparent 45%),
+    linear-gradient(135deg, #172957 0%, #20265f 48%, #251644 100%) !important;
+  border: 1px solid rgba(190, 183, 255, .25) !important;
+  box-shadow: 0 18px 50px rgba(15, 23, 60, .2) !important;
+}
+
+/* Popular Music headings */
+.app-shell[data-theme="light"] .study-music-section .popular-music h1,
+.app-shell[data-theme="light"] .study-music-section .popular-music h2,
+.app-shell[data-theme="light"] .study-music-section .popular-music h3,
+.app-shell[data-theme="light"] .study-music-section .popular-music h4,
+.app-shell[data-theme="light"] .study-music-section .popular-music strong,
+.app-shell[data-theme="light"] .study-music-section .popular-music label {
+  color: #f8f5ff !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .popular-music p {
+  color: #c7c5e5 !important;
+}
+
+/* Search fields */
+.app-shell[data-theme="light"] .study-music-section .popular-music input,
+.app-shell[data-theme="light"] .study-music-section .popular-music select,
+.app-shell[data-theme="light"] .study-music-section .popular-music textarea {
+  color: #f5f3ff !important;
+  background: rgba(16, 20, 48, .96) !important;
+  border-color: rgba(190, 183, 255, .28) !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .popular-music input::placeholder {
+  color: #aaaed0 !important;
+}
+
+/* Popular Music cards and sections */
+.app-shell[data-theme="light"] .study-music-section .popular-music .music-card,
+.app-shell[data-theme="light"] .study-music-section .popular-music .music-section,
+.app-shell[data-theme="light"] .study-music-section .popular-music .recently-played,
+.app-shell[data-theme="light"] .study-music-section .popular-music .music-player,
+.app-shell[data-theme="light"] .study-music-section .popular-music .spotify-player {
+  color: #f5f3ff !important;
+  background: linear-gradient(145deg, rgba(64, 68, 125, .88), rgba(35, 29, 76, .96)) !important;
+  border-color: rgba(190, 183, 255, .25) !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .popular-music .music-card-text h4 {
+  color: #ffffff !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .popular-music .music-card-text p {
+  color: #d0c9e8 !important;
+}
+
+/* Study Sounds heading */
+.app-shell[data-theme="light"] .study-music-section .study-player .study-player__heading h2 {
+  background: linear-gradient(90deg, #ffffff, #c6a5ff) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .study-player__description,
+.app-shell[data-theme="light"] .study-music-section .study-player__note,
+.app-shell[data-theme="light"] .study-music-section .study-player__credit,
+.app-shell[data-theme="light"] .study-music-section .study-now__subtitle,
+.app-shell[data-theme="light"] .study-music-section .study-now__times {
+  color: #d0c9e8 !important;
+}
+
+/* Study Sounds cards */
+.app-shell[data-theme="light"] .study-music-section .study-track {
+  color: #ffffff !important;
+  background: linear-gradient(135deg, rgba(105, 108, 169, .38), rgba(66, 57, 112, .62)) !important;
+  border-color: rgba(190, 183, 255, .28) !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .study-track__title {
+  color: #ffffff !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .study-track__subtitle {
+  color: #d0c9e8 !important;
+}
+
+/* Now-playing panel */
+.app-shell[data-theme="light"] .study-music-section .study-now {
+  color: #f5f3ff !important;
+  background: linear-gradient(145deg, rgba(49, 43, 91, .96), rgba(25, 20, 53, .98)) !important;
+  border-color: rgba(190, 183, 255, .25) !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .study-now h3 {
+  color: #ffffff !important;
+}
+
+/* Study Music tabs */
+.app-shell[data-theme="light"] .study-music-section .study-music-switcher__button {
+  color: #e5def8 !important;
+  background: rgba(40, 35, 77, .88) !important;
+  border-color: rgba(190, 183, 255, .28) !important;
+}
+
+.app-shell[data-theme="light"] .study-music-section .study-music-switcher__button.is-active {
+  color: #ffffff !important;
+  background: linear-gradient(120deg, #8050d9, #4f46a5) !important;
+  border-color: #b69aff !important;
+}
+
+/* FIX: Study Music white backgrounds in light mode */
+.app-shell[data-theme="light"] .popular-music,
+.app-shell[data-theme="light"] .study-player {
+  background: linear-gradient(
+    135deg,
+    #173765 0%,
+    #25265f 52%,
+    #35204f 100%
+  ) !important;
+  color: #f5f3ff !important;
+  border-color: rgba(190, 183, 255, 0.35) !important;
+}
+
+/* Study Music page wrappers */
+.app-shell[data-theme="light"] .main-content .page:has(.popular-music),
+.app-shell[data-theme="light"] .main-content .page:has(.study-player) {
+  background: linear-gradient(
+    135deg,
+    #173765,
+    #25265f 52%,
+    #35204f
+  ) !important;
+  color: #f5f3ff !important;
+}
+
+/* Make the music panel text readable */
+.app-shell[data-theme="light"] .popular-music h1,
+.app-shell[data-theme="light"] .popular-music h2,
+.app-shell[data-theme="light"] .popular-music h3,
+.app-shell[data-theme="light"] .popular-music p,
+.app-shell[data-theme="light"] .study-player h2,
+.app-shell[data-theme="light"] .study-player h3 {
+  color: #f5f3ff !important;
+}
+
+
+/* ==================================================
+   PRODUCTIVITY PREDICTOR — MATCH STUDY MUSIC THEME
+   ================================================== */
+
+.app-shell[data-theme="light"] .main-content .page:has(.lw-predict-page),
+.app-shell[data-theme="dark"] .main-content .page:has(.lw-predict-page) {
+  max-width: none !important;
+  padding: 0 !important;
+  background: linear-gradient(
+    135deg,
+    #173765 0%,
+    #25265f 52%,
+    #35204f 100%
+  ) !important;
+  color: #f5f3ff !important;
+}
+
+.app-shell .main-content:has(.lw-predict-page) {
+  background: linear-gradient(
+    135deg,
+    #173765 0%,
+    #25265f 52%,
+    #35204f 100%
+  ) !important;
+}
+
+.app-shell .lw-predict-page {
+  width: 100%;
+  min-height: 100vh;
+  color: #f5f3ff !important;
+  background: linear-gradient(
+    135deg,
+    #173765 0%,
+    #25265f 52%,
+    #35204f 100%
+  ) !important;
+}
+
+.app-shell .lw-predict-page .lw-subtitle,
+.app-shell .lw-predict-page .lw-section-heading p {
+  color: #c5b9e2 !important;
+}
+
+/* ============================================================
+   STUDYSPARK — PREDICTOR LIGHT MODE
+   Match Prediction History's aurora + dark glass appearance
+   ============================================================ */
+
+.app-shell[data-theme="light"] .predictor-peacock-page {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: calc(100vh - 68px);
+
+  background:
+    radial-gradient(
+      ellipse at 2% 6%,
+      rgba(41, 220, 203, .28),
+      transparent 36%
+    ),
+    radial-gradient(
+      ellipse at 98% 22%,
+      rgba(62, 116, 236, .33),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 24% 84%,
+      rgba(129, 54, 209, .32),
+      transparent 48%
+    ),
+    linear-gradient(
+      135deg,
+      #102454 0%,
+      #172b72 36%,
+      #161b60 68%,
+      #160d49 100%
+    ) !important;
+}
+
+/* Flowing aurora waves */
+.app-shell[data-theme="light"] .predictor-peacock-page::before,
+.app-shell[data-theme="light"] .predictor-peacock-page::after {
+  content: "";
+  position: absolute;
+  display: block;
+  pointer-events: none;
+  z-index: 0;
+  width: 150%;
+  left: -22%;
+  border-radius: 48% 52% 54% 46% / 62% 45% 55% 38%;
+}
+
+.app-shell[data-theme="light"] .predictor-peacock-page::before {
+  top: -280px;
+  height: 660px;
+  transform: rotate(-11deg);
+
+  background: linear-gradient(
+    105deg,
+    rgba(31, 222, 197, .90),
+    rgba(37, 183, 217, .66) 40%,
+    rgba(44, 91, 210, .36) 75%,
+    rgba(55, 61, 183, .13)
+  );
+
+  box-shadow:
+    0 42px 0 rgba(49, 219, 207, .13),
+    0 91px 0 rgba(50, 133, 234, .13);
+}
+
+.app-shell[data-theme="light"] .predictor-peacock-page::after {
+  top: 440px;
+  height: 640px;
+  transform: rotate(-13deg);
+
+  background: linear-gradient(
+    110deg,
+    rgba(94, 52, 192, .70),
+    rgba(106, 58, 208, .46) 50%,
+    rgba(236, 57, 164, .43) 86%,
+    rgba(255, 99, 150, .56)
+  );
+
+  box-shadow:
+    0 45px 0 rgba(153, 56, 199, .19),
+    0 95px 0 rgba(252, 61, 142, .24);
+}
+
+/* Remove the Predictor's opaque black background */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-predict-page {
+  position: relative;
+  z-index: 1;
+  min-height: calc(100vh - 68px);
+  background: transparent !important;
+  color: #f5f3ff !important;
+}
+
+/* Header */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-header h1 {
+  color: #f9f6ff !important;
+  background: none !important;
+  -webkit-text-fill-color: #f9f6ff !important;
+  text-shadow: 0 3px 25px rgba(15, 20, 75, .25);
+}
+
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-subtitle {
+  color: #dce4ff !important;
+}
+
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-eyebrow {
+  color: #8ff5e8 !important;
+  background: rgba(19, 68, 116, .35) !important;
+  border-color: rgba(143, 245, 232, .35) !important;
+}
+
+/* Main glass panels */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-habits-panel,
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-result-panel {
+  background: linear-gradient(
+    135deg,
+    rgba(82, 116, 195, .24),
+    rgba(25, 33, 91, .68) 52%,
+    rgba(106, 55, 161, .32)
+  ) !important;
+
+  border: 1px solid rgba(178, 219, 255, .35) !important;
+  border-radius: 24px;
+
+  box-shadow:
+    0 18px 42px rgba(4, 11, 61, .23),
+    inset 0 1px rgba(255, 255, 255, .19);
+
+  backdrop-filter: blur(23px) saturate(150%);
+  -webkit-backdrop-filter: blur(23px) saturate(150%);
+}
+
+/* Individual habit cards */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-input-card {
+  background: linear-gradient(
+    135deg,
+    rgba(55, 58, 103, .78),
+    rgba(43, 36, 75, .86)
+  ) !important;
+
+  border: 1px solid rgba(178, 195, 245, .22) !important;
+  border-radius: 19px;
+  color: #f5f3ff !important;
+
+  box-shadow:
+    0 12px 28px rgba(7, 10, 39, .16),
+    inset 0 1px rgba(255, 255, 255, .10);
+}
+
+/* Text inside cards */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-predict-page
+:is(h2, h3, strong, label) {
+  color: #f9f6ff !important;
+}
+
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-predict-page
+:is(p, span) {
+  color: #dce4ff;
+}
+
+/* Section headings */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-section-heading p,
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-input-top span {
+  color: #c5d4f5 !important;
+}
+
+/* Result area */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-result-empty {
+  background: transparent !important;
+  color: #f5f3ff !important;
+}
+
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-result-empty
+:is(h2, p, span) {
+  color: #f0edff !important;
+}
+
+/* Range controls */
+.app-shell[data-theme="light"]
+.predictor-peacock-page .lw-input-card input[type="range"] {
+  accent-color: #69e5dc;
+}
+
+/* Responsive wave positioning */
+@media (max-width: 760px) {
+  .app-shell[data-theme="light"]
+  .predictor-peacock-page::before {
+    top: -320px;
+    height: 580px;
+  }
+
+  .app-shell[data-theme="light"]
+  .predictor-peacock-page::after {
+    top: 530px;
+    height: 480px;
+  }
+}
+
+/* Fix sidebar navigation in light mode */
+.app-shell[data-theme="light"] .sidebar .nav-item {
+  color: #526176;
+  background: transparent;
+  border-color: transparent;
+}
+
+.app-shell[data-theme="light"] .sidebar .nav-item:hover {
+  color: #1D4ED8;
+  background: #EFF6FF;
+  border-color: #BFDBFE;
+  box-shadow: none;
+}
+
+.app-shell[data-theme="light"] .sidebar .nav-item.active {
+  color: #1D4ED8;
+  background: #DBEAFE;
+  border-color: #BFDBFE;
+  box-shadow: inset 3px 0 0 #2563EB;
+}
+
+.app-shell[data-theme="light"] .sidebar .nav-item.active .nav-icon {
+  filter: none;
+}
+
+/* =========================================================
+   STUDYSPARK NAVBAR — ADAPTIVE DARK AND LIGHT THEMES
+   ========================================================= */
+
+/* Common navbar properties */
+.app-shell .topbar {
+  border-bottom: 1px solid rgba(160, 180, 255, 0.25);
+  backdrop-filter: blur(26px) saturate(155%);
+  -webkit-backdrop-filter: blur(26px) saturate(155%);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+/* =========================================================
+   DARK MODE — DEEP NAVY BLUE
+   ========================================================= */
+
+[data-theme="dark"] .app-shell .topbar,
+.app-shell[data-theme="dark"] .topbar,
+.app-shell:not([data-theme="light"]) .topbar {
+  background: linear-gradient(
+    105deg,
+    rgba(9, 29, 82, 0.97) 0%,
+    rgba(20, 28, 91, 0.96) 55%,
+    rgba(31, 26, 88, 0.97) 100%
+  ) !important;
+
+  border-bottom-color: rgba(111, 173, 255, 0.28);
+
+  box-shadow: 0 8px 28px rgba(3, 8, 42, 0.18);
+}
+
+/* Dark mode text */
+[data-theme="dark"] .app-shell .topbar .breadcrumb,
+.app-shell[data-theme="dark"] .topbar .breadcrumb,
+.app-shell:not([data-theme="light"]) .topbar .breadcrumb {
+  color: #e1e9ff !important;
+}
+
+[data-theme="dark"] .app-shell .topbar .breadcrumb span,
+.app-shell[data-theme="dark"] .topbar .breadcrumb span,
+.app-shell:not([data-theme="light"]) .topbar .breadcrumb span {
+  color: #a99be9 !important;
+}
+
+[data-theme="dark"] .app-shell .topbar .topbar-right,
+.app-shell[data-theme="dark"] .topbar .topbar-right,
+.app-shell:not([data-theme="light"]) .topbar .topbar-right {
+  color: #d6e4ff !important;
+}
+
+/* =========================================================
+   LIGHT MODE — MUTED BLUE / LAVENDER
+   ========================================================= */
+
+[data-theme="light"] .app-shell .topbar,
+.app-shell[data-theme="light"] .topbar {
+  background: linear-gradient(
+    105deg,
+    rgba(57, 82, 125, 0.96) 0%,
+    rgba(67, 76, 126, 0.96) 52%,
+    rgba(83, 68, 119, 0.96) 100%
+  ) !important;
+
+  border-bottom-color: rgba(210, 199, 255, 0.30);
+
+  box-shadow: 0 8px 28px rgba(39, 44, 91, 0.14);
+}
+
+/* Light mode text */
+[data-theme="light"] .app-shell .topbar .breadcrumb,
+.app-shell[data-theme="light"] .topbar .breadcrumb {
+  color: #e8e3fa !important;
+}
+
+[data-theme="light"] .app-shell .topbar .breadcrumb span,
+.app-shell[data-theme="light"] .topbar .breadcrumb span {
+  color: #c7b9ed !important;
+}
+
+[data-theme="light"] .app-shell .topbar .topbar-right,
+.app-shell[data-theme="light"] .topbar .topbar-right {
+  color: #d9d1ed !important;
+}
+
+/* =========================================================
+   BUTTONS — SAME PURPLE GLASS STYLE IN BOTH THEMES
+   ========================================================= */
+
+.app-shell .topbar .sidebar-toggle,
+.app-shell .topbar .theme-toggle,
+.app-shell .topbar .account-trigger {
+  color: #f7f3ff !important;
+
+  background: linear-gradient(
+    135deg,
+    rgba(76, 52, 139, 0.88),
+    rgba(48, 39, 104, 0.92)
+  ) !important;
+
+  border: 1px solid rgba(190, 163, 255, 0.36) !important;
+
+  box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.13),
+    0 4px 14px rgba(12, 10, 49, 0.16) !important;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+/* Button hover */
+.app-shell .topbar .sidebar-toggle:hover,
+.app-shell .topbar .theme-toggle:hover,
+.app-shell .topbar .account-trigger:hover {
+  background: linear-gradient(
+    135deg,
+    rgba(111, 81, 183, 0.92),
+    rgba(76, 57, 139, 0.94)
+  ) !important;
+
+  border-color: rgba(218, 197, 255, 0.65) !important;
+}
+
+/* Account avatar */
+.app-shell .topbar .account-avatar {
+  background: linear-gradient(
+    140deg,
+    #b477e6,
+    #8556cf 65%,
+    #6572dc
+  ) !important;
+}
+
+
+/* =====================================================
+   LIGHT MODE — SIDEBAR MATCHES THE AURORA MODULE THEME
+   Navy + teal + royal blue + purple glass
+===================================================== */
+
+.app-shell[data-theme="light"] .sidebar {
+  isolation: isolate !important;
+
+  background:
+    radial-gradient(
+      ellipse 220px 300px at 0% 5%,
+      rgba(31, 222, 197, 0.22),
+      transparent 75%
+    ),
+    radial-gradient(
+      ellipse 220px 300px at 100% 85%,
+      rgba(153, 56, 199, 0.24),
+      transparent 75%
+    ),
+    linear-gradient(
+      160deg,
+      #102454 0%,
+      #172b72 38%,
+      #161b60 70%,
+      #160d49 100%
+    ) !important;
+
+  border-right: 1px solid rgba(151, 190, 255, 0.25) !important;
+
+  box-shadow:
+    inset -1px 0 rgba(255, 255, 255, 0.08),
+    10px 0 35px rgba(4, 11, 61, 0.2) !important;
+
+  backdrop-filter: blur(24px) saturate(145%);
+  -webkit-backdrop-filter: blur(24px) saturate(145%);
+}
+
+/* Brand */
+.app-shell[data-theme="light"] .sidebar .brand {
+  color: #f9f6ff !important;
+}
+
+.app-shell[data-theme="light"] .sidebar .brand-accent {
+  color: #a9a0ff !important;
+}
+
+/* Workspace label */
+.app-shell[data-theme="light"] .sidebar .sidebar-label {
+  color: #8fe9e8 !important;
+  letter-spacing: 0.16em;
+}
+
+/* Navigation */
+.app-shell[data-theme="light"] .sidebar .nav-item {
+  color: #d5e1ff !important;
+  background: transparent !important;
+  border: 1px solid transparent !important;
+  border-radius: 13px;
+
+  transition:
+    background 0.22s ease,
+    border-color 0.22s ease,
+    box-shadow 0.22s ease,
+    color 0.22s ease,
+    transform 0.22s ease;
+}
+
+/* Navigation hover */
+.app-shell[data-theme="light"] .sidebar .nav-item:hover {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    110deg,
+    rgba(31, 222, 197, 0.16),
+    rgba(76, 111, 225, 0.20),
+    rgba(153, 56, 199, 0.16)
+  ) !important;
+
+  border-color: rgba(143, 245, 232, 0.28) !important;
+
+  box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.08),
+    0 5px 20px rgba(35, 92, 190, 0.16);
+
+  transform: translateX(2px);
+}
+
+/* Active navigation */
+.app-shell[data-theme="light"] .sidebar .nav-item.active {
+  color: #ffffff !important;
+
+  background: linear-gradient(
+    110deg,
+    rgba(27, 190, 190, 0.90),
+    rgba(48, 104, 213, 0.90) 55%,
+    rgba(127, 65, 190, 0.90)
+  ) !important;
+
+  border: 1px solid rgba(166, 226, 255, 0.55) !important;
+
+  box-shadow:
+    inset 3px 0 0 #9af5ed,
+    inset 0 1px rgba(255, 255, 255, 0.22),
+    0 6px 22px rgba(40, 126, 205, 0.25);
+}
+
+/* Navigation icons */
+.app-shell[data-theme="light"] .sidebar .nav-item .nav-icon {
+  color: inherit !important;
+}
+
+.app-shell[data-theme="light"] .sidebar .nav-item.active .nav-icon {
+  color: #ffffff !important;
+  filter: drop-shadow(0 0 5px rgba(143, 245, 232, 0.5));
+}
+
+/* AI count badge */
+.app-shell[data-theme="light"] .sidebar .nav-count {
+  color: #d9c5ff !important;
+  background: rgba(139, 92, 246, 0.22) !important;
+  border: 1px solid rgba(190, 155, 255, 0.35) !important;
+}
+
+/* Help card */
+.app-shell[data-theme="light"] .sidebar .help-card {
+  background: linear-gradient(
+    140deg,
+    rgba(48, 105, 175, 0.25),
+    rgba(89, 53, 145, 0.30)
+  ) !important;
+
+  border: 1px solid rgba(163, 190, 255, 0.25) !important;
+
+  box-shadow:
+    inset 0 1px rgba(255, 255, 255, 0.08),
+    0 10px 28px rgba(4, 11, 61, 0.15);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.app-shell[data-theme="light"] .sidebar .help-card h3 {
+  color: #f9f6ff !important;
+}
+
+.app-shell[data-theme="light"] .sidebar .help-card p {
+  color: #c5d4f5 !important;
+}
+
+/* Profile section */
+.app-shell[data-theme="light"] .sidebar .profile {
+  color: #e3e9ff !important;
+  border-color: rgba(163, 190, 255, 0.22) !important;
+}
+
+.app-shell[data-theme="light"] .sidebar .profile strong {
+  color: #ffffff !important;
+}

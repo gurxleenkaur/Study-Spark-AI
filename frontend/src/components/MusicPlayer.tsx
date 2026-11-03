@@ -311,11 +311,15 @@ export default function MusicPlayer() {
       }
 
       try {
-        audio.src = sound.audioUrl;
-        audio.load();
-        audio.volume = volume;
+        audio.pause();
+audio.loop = true;
+audio.currentTime = 0;
+audio.src = sound.audioUrl;
+audio.volume = volume;
 
-        await audio.play();
+audio.load();
+
+await audio.play();
 
         setIsPlaying(true);
       } catch {
@@ -375,7 +379,6 @@ export default function MusicPlayer() {
 
 setIsPlaying(true);
 
-      setIsPlaying(true);
     } catch {
       stopGeneratedSound();
       setIsPlaying(false);
@@ -433,6 +436,7 @@ setIsPlaying(true);
     const audio = audioRef.current;
 
     if (!audio) return;
+    audio.loop = true;
 
     const updateTime = () => setCurrentTime(audio.currentTime || 0);
 
@@ -442,10 +446,12 @@ setIsPlaying(true);
       );
     };
 
-    const handleEnded = () => {
+   const handleEnded = () => {
       setIsPlaying(false);
       setCurrentTime(0);
     };
+
+
 
     const handleError = () => {
       setIsPlaying(false);
@@ -501,7 +507,11 @@ setIsPlaying(true);
 
   return (
     <main className="study-player">
-      <audio ref={audioRef} preload="metadata" />
+      <audio
+  ref={audioRef}
+  preload="metadata"
+  loop
+/>
 
       <header className="study-player__heading">
         <div>
@@ -588,9 +598,7 @@ setIsPlaying(true);
             })}
           </div>
 
-          <p className="study-player__note">
-            Choose a recording or a browser-generated focus sound.
-          </p>
+          
         </div>
 
         <section className="study-now">

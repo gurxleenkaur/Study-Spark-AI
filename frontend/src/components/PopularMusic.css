@@ -1228,3 +1228,103 @@
     gap: 16px;
   }
 }
+
+
+/* ==========================================
+   POPULAR MUSIC — LIGHT THEME READABILITY FIX
+   ========================================== */
+
+[data-theme="light"] .popular-music {
+  color: #f5f0ff;
+  background:
+    radial-gradient(
+      ellipse at 5% 0%,
+      rgba(76, 29, 149, 0.3),
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at 100% 25%,
+      rgba(124, 58, 237, 0.22),
+      transparent 38%
+    ),
+    linear-gradient(145deg, #130a25, #0b0718 72%);
+  border: 1px solid rgba(202, 177, 222, 0.2);
+}
+
+[data-theme="light"] .popular-music .music-heading h2,
+[data-theme="light"] .popular-music .music-section-title h3,
+[data-theme="light"] .popular-music .player-panel-heading h3 {
+  color: #f8f3ff;
+}
+
+[data-theme="light"] .popular-music .music-heading > div > p,
+[data-theme="light"] .popular-music .music-section-title p,
+[data-theme="light"] .popular-music .music-footer,
+[data-theme="light"] .popular-music .player-note {
+  color: #bcb0ce;
+}
+
+/* Search bar */
+[data-theme="light"] .popular-music .music-search {
+  background: rgba(23, 18, 42, 0.96);
+  border: 1px solid rgba(167, 139, 250, 0.3);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
+}
+
+[data-theme="light"] .popular-music .music-search input {
+  color: #f5f3ff;
+  background: transparent;
+}
+
+[data-theme="light"] .popular-music .music-search input::placeholder {
+  color: #aaa1c2;
+}
+
+/* Category buttons */
+[data-theme="light"] .popular-music .music-category {
+  color: #d4cce5;
+  background: rgba(30, 27, 49, 0.92);
+  border-color: rgba(167, 139, 250, 0.22);
+}
+
+[data-theme="light"] .popular-music .music-category:hover,
+[data-theme="light"] .popular-music .music-category.active {
+  color: #ffffff;
+  background: linear-gradient(120deg, #7c3aed, #5b21b6);
+  border-color: #a78bfa;
+}
+
+/* Song cards */
+[data-theme="light"] .popular-music .music-card {
+  color: #f5f0ff;
+  background: linear-gradient(
+    145deg,
+    rgba(43, 35, 61, 0.97),
+    rgba(20, 16, 38, 0.99)
+  );
+  border-color: rgba(202, 177, 222, 0.2);
+}
+
+[data-theme="light"] .popular-music .music-card-info h4 {
+  color: #f8f3ff;
+}
+
+[data-theme="light"] .popular-music .music-card-info p {
+  color: #bcb0ce;
+}
+
+[data-theme="light"] .popular-music .music-empty,
+[data-theme="light"] .popular-music .music-player-panel {
+  color: #f5f0ff;
+  background: linear-gradient(
+    145deg,
+    rgba(43, 35, 48, 0.97),
+    rgba(20, 16, 34, 0.99)
+  );
+  border-color: rgba(202, 177, 222, 0.2);
+}
+
+[data-theme="light"] .popular-music .music-empty p,
+[data-theme="light"] .popular-music .player-panel-heading p {
+  color: #bcb0ce;
+}

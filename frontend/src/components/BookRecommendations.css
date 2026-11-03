@@ -538,6 +538,7 @@
   overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+  line-clamp: 3;
 }
 
 .br-author {
@@ -566,6 +567,7 @@
   overflow-wrap: anywhere;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 3;
+  line-clamp: 3;
 }
 
 /* =========================================
@@ -934,5 +936,382 @@
 @media (prefers-reduced-motion: reduce) {
   .br-page .br-snowfall {
     display: none;
+  }
+}
+
+/* ============================================================
+   BOOK RECOMMENDATIONS — LIGHT MODE AURORA THEME
+   Matches the Prediction History light-mode appearance
+   ============================================================ */
+
+.app-shell[data-theme="light"] .br-page {
+  --br-bg: #14245b;
+  --br-surface: rgba(32, 39, 94, 0.66);
+  --br-border: rgba(183, 205, 255, 0.25);
+  --br-pink: #f0a6d5;
+  --br-purple: #b69aff;
+  --br-muted: #c6d5f5;
+  --br-text: #f7f3ff;
+
+  position: relative;
+  isolation: isolate;
+  color: #f7f3ff !important;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 8%,
+      rgba(37, 216, 197, 0.58),
+      transparent 42%
+    ),
+    radial-gradient(
+      ellipse at 100% 12%,
+      rgba(75, 113, 231, 0.56),
+      transparent 48%
+    ),
+    radial-gradient(
+      ellipse at 88% 90%,
+      rgba(180, 55, 191, 0.45),
+      transparent 45%
+    ),
+    radial-gradient(
+      ellipse at 15% 100%,
+      rgba(28, 126, 207, 0.40),
+      transparent 48%
+    ),
+    linear-gradient(
+      135deg,
+      #12345e 0%,
+      #192d70 40%,
+      #20205e 72%,
+      #30154f 100%
+    ) !important;
+}
+
+/* Aurora glow */
+.app-shell[data-theme="light"] .br-page::before {
+  background: #22d9d0 !important;
+  opacity: 0.23;
+  filter: blur(100px);
+}
+
+.app-shell[data-theme="light"] .br-page::after {
+  background: #a34ee5 !important;
+  opacity: 0.25;
+  filter: blur(110px);
+}
+
+/* Header */
+.app-shell[data-theme="light"] .br-header {
+  position: relative;
+  z-index: 1;
+}
+
+.app-shell[data-theme="light"] .br-eyebrow {
+  color: #8cf3e6 !important;
+}
+
+.app-shell[data-theme="light"] .br-eyebrow::before {
+  background: #a98aff;
+  box-shadow: 0 0 14px #a98aff;
+}
+
+.app-shell[data-theme="light"] .br-header h1 {
+  color: #ffffff !important;
+  background: none !important;
+  -webkit-text-fill-color: #ffffff !important;
+}
+
+.app-shell[data-theme="light"] .br-header h1 span {
+  color: #e4c8ff !important;
+  background: none !important;
+  -webkit-text-fill-color: #e4c8ff !important;
+}
+
+.app-shell[data-theme="light"] .br-header p {
+  color: #d9e5ff !important;
+}
+
+/* Search glass panel */
+.app-shell[data-theme="light"] .br-search {
+  position: relative;
+  z-index: 1;
+
+  border: 1px solid rgba(185, 207, 255, 0.30) !important;
+  background: linear-gradient(
+    125deg,
+    rgba(54, 77, 145, 0.55),
+    rgba(35, 36, 102, 0.72)
+  ) !important;
+
+  box-shadow:
+    0 16px 38px rgba(5, 12, 55, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16) !important;
+
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+.app-shell[data-theme="light"] .br-search:focus-within {
+  border-color: rgba(139, 233, 238, 0.65) !important;
+  background: rgba(38, 52, 112, 0.85) !important;
+}
+
+.app-shell[data-theme="light"] .br-search > span {
+  color: #a7f2ec !important;
+}
+
+.app-shell[data-theme="light"] .br-search input {
+  color: #ffffff !important;
+  background: transparent !important;
+}
+
+.app-shell[data-theme="light"] .br-search input::placeholder {
+  color: #c0cce9 !important;
+}
+
+/* Search button */
+.app-shell[data-theme="light"] .br-search button {
+  color: #ffffff !important;
+  border-color: rgba(220, 194, 255, 0.35) !important;
+  background: linear-gradient(
+    120deg,
+    #4269c5,
+    #7850bd
+  ) !important;
+
+  box-shadow:
+    0 6px 20px rgba(17, 15, 75, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.20);
+}
+
+.app-shell[data-theme="light"] .br-search button:hover:not(:disabled) {
+  background: linear-gradient(
+    120deg,
+    #527ee0,
+    #9663d6
+  ) !important;
+}
+
+/* Topic chips */
+.app-shell[data-theme="light"] .br-topics {
+  position: relative;
+  z-index: 1;
+}
+
+.app-shell[data-theme="light"] .br-topics button {
+  color: #e2e8ff !important;
+  border-color: rgba(191, 210, 255, 0.23) !important;
+  background: rgba(37, 48, 105, 0.56) !important;
+}
+
+.app-shell[data-theme="light"] .br-topics button:hover {
+  color: #ffffff !important;
+  border-color: rgba(151, 226, 255, 0.60) !important;
+  background: linear-gradient(
+    130deg,
+    rgba(39, 170, 184, 0.40),
+    rgba(125, 76, 190, 0.55)
+  ) !important;
+}
+
+/* Section headings */
+.app-shell[data-theme="light"] .br-section-heading {
+  position: relative;
+  z-index: 1;
+}
+
+.app-shell[data-theme="light"] .br-section-heading h2 {
+  color: #ffffff !important;
+}
+
+.app-shell[data-theme="light"] .br-section-heading p {
+  color: #d0dcf8 !important;
+}
+
+.app-shell[data-theme="light"] .br-section-heading > span {
+  color: #a9f0eb !important;
+}
+
+/* Book grid */
+.app-shell[data-theme="light"] .br-grid {
+  position: relative;
+  z-index: 1;
+}
+
+/* Book cards — dark glass, never white */
+.app-shell[data-theme="light"] .br-card {
+  color: #f7f3ff !important;
+
+  border: 1px solid rgba(184, 204, 255, 0.27) !important;
+  border-radius: 21px;
+
+  background: linear-gradient(
+    145deg,
+    rgba(66, 83, 145, 0.72),
+    rgba(31, 35, 91, 0.88) 58%,
+    rgba(83, 44, 119, 0.72)
+  ) !important;
+
+  box-shadow:
+    0 15px 35px rgba(5, 10, 48, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 0.13) !important;
+
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+}
+
+.app-shell[data-theme="light"] .br-card:hover {
+  border-color: rgba(155, 229, 245, 0.55) !important;
+
+  box-shadow:
+    0 22px 45px rgba(5, 10, 48, 0.30),
+    0 0 22px rgba(105, 174, 255, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+}
+
+.app-shell[data-theme="light"] .br-card::before {
+  background: linear-gradient(
+    110deg,
+    transparent,
+    rgba(255, 255, 255, 0.10),
+    transparent
+  );
+}
+
+/* Book cover area */
+.app-shell[data-theme="light"] .br-cover {
+  background:
+    radial-gradient(
+      circle at 50% 20%,
+      rgba(112, 151, 231, 0.25),
+      transparent 65%
+    ),
+    linear-gradient(
+      145deg,
+      #283969,
+      #20234e 55%,
+      #321d57
+    ) !important;
+}
+
+.app-shell[data-theme="light"] .br-no-cover {
+  color: #c5b1ff !important;
+}
+
+/* Favorite button */
+.app-shell[data-theme="light"] .br-favorite {
+  color: #ffffff !important;
+  border-color: rgba(210, 219, 255, 0.35) !important;
+  background: rgba(31, 34, 83, 0.82) !important;
+}
+
+.app-shell[data-theme="light"] .br-favorite:hover {
+  border-color: rgba(255, 169, 218, 0.75) !important;
+  background: rgba(111, 54, 145, 0.90) !important;
+}
+
+.app-shell[data-theme="light"] .br-favorite.is-favorite {
+  color: #ff9fcf !important;
+  background: rgba(119, 47, 112, 0.70) !important;
+}
+
+/* Book information */
+.app-shell[data-theme="light"] .br-card-content {
+  color: #f7f3ff !important;
+}
+
+.app-shell[data-theme="light"] .br-categories {
+  color: #a8f0e9 !important;
+}
+
+.app-shell[data-theme="light"] .br-card h3 {
+  color: #ffffff !important;
+}
+
+.app-shell[data-theme="light"] .br-author {
+  color: #d0d8f3 !important;
+}
+
+.app-shell[data-theme="light"] .br-rating {
+  color: #ffdc9e !important;
+}
+
+.app-shell[data-theme="light"] .br-description {
+  color: #cbd5ef !important;
+}
+
+/* Book action links */
+.app-shell[data-theme="light"] .br-card-actions a {
+  color: #e8e0ff !important;
+  border-color: rgba(183, 168, 255, 0.38) !important;
+
+  background: linear-gradient(
+    120deg,
+    rgba(54, 106, 183, 0.45),
+    rgba(115, 69, 164, 0.48)
+  ) !important;
+}
+
+.app-shell[data-theme="light"] .br-card-actions a:hover {
+  color: #ffffff !important;
+  border-color: rgba(158, 230, 247, 0.65) !important;
+
+  background: linear-gradient(
+    115deg,
+    rgba(43, 143, 175, 0.68),
+    rgba(129, 79, 194, 0.72)
+  ) !important;
+}
+
+/* Loading, error and empty messages */
+.app-shell[data-theme="light"] .br-message,
+.app-shell[data-theme="light"] .br-loading {
+  color: #e9e9ff !important;
+  border-color: rgba(187, 207, 255, 0.27) !important;
+
+  background: rgba(35, 42, 101, 0.72) !important;
+
+  box-shadow: 0 12px 30px rgba(5, 10, 48, 0.18);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+
+/* Favorites note */
+.app-shell[data-theme="light"] .br-favorites-note {
+  color: #aaf1e9 !important;
+  border-color: rgba(156, 217, 255, 0.25) !important;
+
+  background: linear-gradient(
+    120deg,
+    rgba(40, 111, 151, 0.42),
+    rgba(91, 55, 143, 0.46)
+  ) !important;
+}
+
+.app-shell[data-theme="light"] .br-favorites-note span {
+  color: #d4ddf7 !important;
+}
+
+/* Snowfall visibility */
+.app-shell[data-theme="light"] .br-page .br-snowfall span {
+  color: #e8faff;
+  text-shadow:
+    0 0 6px rgba(173, 231, 255, 0.95),
+    0 0 14px rgba(165, 147, 255, 0.75);
+}
+
+/* Responsive safety */
+@media (max-width: 600px) {
+  .app-shell[data-theme="light"] .br-page {
+    padding: 18px;
+  }
+
+  .app-shell[data-theme="light"] .br-card {
+    background: linear-gradient(
+      145deg,
+      rgba(66, 83, 145, 0.78),
+      rgba(31, 35, 91, 0.91)
+    ) !important;
   }
 }
