@@ -397,22 +397,46 @@ export async function getSpotifyTrack(
 
 export async function searchSpotifyTracks(
   query: string,
+  totalLimit = 30
 ): Promise<SpotifyTrack[]> {
-  if (!query.trim()) {
-    return [];
+  const token = getSpotifyAccessToken(); // Use your existing token function
+
+  const tracks: SpotifyTrack[] = [];
+  const pageSize = 10;
+
+  for (let offset = 0; offset < totalLimit; offset += pageSize) {
+    const limit = Math.min(pageSize, totalLimit - offset);
+
+    const params = new URLSearchParams({
+      q: query,
+      type: 'track',
+      limit: String(limit),
+      offset: String(offset),
+    });
+
+    const response = await fetch(
+      `https://api.spotify.com/v1/search?${params}`,
+      {
+        headers: {
+          Authorization: `Bearer ${token}`,
+        },
+      }
+    );
+
+    if (!response.ok) {
+      throw new Error(`Spotify search failed: ${response.status}`);
+    }
+
+    const data: SearchResponse = await response.json();
+    const pageTracks: SpotifyTrack[] = data.tracks?.items ?? [];
+
+    tracks.push(...pageTracks);
+
+    if (pageTracks.length < limit) break;
   }
 
-  const params = new URLSearchParams({
-    q: query.trim(),
-    type: 'track',
-    limit: '10',
-  });
-
-  const data = await spotifyRequest<SearchResponse>(
-    `/search?${params.toString()}`,
-  );
-
-  return data.tracks?.items ?? [];
+  // Remove duplicate tracks by Spotify ID
+  return [...new Map(tracks.map(track => [track.id, track])).values()];
 }
 
 // --------------------------------------------------
