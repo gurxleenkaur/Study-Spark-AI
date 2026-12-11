@@ -520,9 +520,7 @@ function ProgressTracker() {
             <div className="brand-mark">LW</div>
 
             <div>
-              <strong>
-                LifeWise <span>AI</span>
-              </strong>
+              
               <small>FOCUS &amp; PROGRESS</small>
             </div>
           </div>
