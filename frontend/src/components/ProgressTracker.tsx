@@ -515,22 +515,7 @@ function ProgressTracker() {
   return (
     <div className="progress-tracker-shell">
       <div className="app-shell">
-        <header className="topbar">
-          <div className="brand">
-            <div className="brand-mark">LW</div>
-
-            <div>
-              
-              <small>FOCUS &amp; PROGRESS</small>
-            </div>
-          </div>
-
-          <div className="top-date">
-            <span className="live-dot" />
-            {today}
-            <span className="local-pill">LOCAL WORKSPACE</span>
-          </div>
-        </header>
+      
 
         <main className="dashboard">
           <section className="welcome-row">
@@ -1042,10 +1027,7 @@ function ProgressTracker() {
           </section>
 
           <footer className="footer">
-            <span>
-              ✦ LifeWise AI <b>·</b> Build a routine that works for you
-            </span>
-
+           
             <span>
               Local dashboard · Your progress, your pace
             </span>
