@@ -1,16 +1,25 @@
+
 # ✦ StudySpark AI
 
-\<h3 align="center">Your Learning Space, Powered by AI.\</h3>
+<h3 align="center">Your Learning Space, Powered by AI.</h3>
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Learn+Smarter+with+AI;Track+Your+Learning+Progress;Stay+Focused+and+Productive;Discover+Books+and+Learning+Resources;Your+Personal+AI+Study+Companion](https://readme-typing-svg.demolab.com?font=Poppins\&size=22\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=750\&lines=Learn+Smarter+with+AI;Track+Your+Learning+Progress;Stay+Focused+and+Productive;Discover+Books+and+Learning+Resources;Your+Personal+AI+Study+Companion)"/> \</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Learn+Smarter+with+AI;Track+Your+Learning+Progress;Stay+Focused+and+Productive;Discover+Books+and+Learning+Resources;Your+Personal+AI+Study+Companion"/>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Project-AI%20Powered-7C3AED?style=for-the-badge](https://img.shields.io/badge/Project-AI%20Powered-7C3AED?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Platform-Web%20Application-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Platform-Web%20Application-8A2BE2?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Project-AI%20Powered-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Platform-Web%20Application-8A2BE2?style=for-the-badge"/>
+</p>
 
-\<p align="center">   \*\*Learn Smarter • Stay Organized • Track Progress • Achieve More\*\* \</p>
+<p align="center">
+  <b>Learn Smarter • Stay Organized • Track Progress • Achieve More</b>
+</p>
 
 ---
 
-## 01 / THE IDEA
+## ✨ 01 / THE IDEA
 
 Studying often involves switching between multiple applications for notes, revision, quizzes, schedules, music, and productivity tracking.
 
@@ -22,7 +31,7 @@ From generating AI-assisted learning materials to tracking study sessions, disco
 
 ---
 
-## 02 / INSIDE THE WORKSPACE
+## 🚀 02 / INSIDE THE WORKSPACE
 
 ### 🧠 AI-Powered Learning Assistant
 
@@ -42,7 +51,7 @@ From generating AI-assisted learning materials to tracking study sessions, disco
 
 - Predict student productivity using machine learning.
 - Analyze daily study habits and lifestyle inputs.
-- Evaluate factors such as study hours, screen time, sleep, stress, social media usage, multitasking, and attendance.
+- Evaluate study hours, screen time, sleep, stress, social media usage, multitasking, and attendance.
 - Generate personalized productivity insights and recommendations.
 
 ### 📊 Prediction History
@@ -87,94 +96,103 @@ From generating AI-assisted learning materials to tracking study sessions, disco
 
 ---
 
-## 03 / THE LEARNING EXPERIENCE
+## 🌌 03 / THE LEARNING EXPERIENCE
 
 ```text
-                  STUDYSPARK AI
-                       |
-          +------------+------------+
-          |            |            |
-          v            v            v
-      AI LEARNING   PRODUCTIVITY   DISCOVERY
-          |            |            |
-     +----+----+   +---+------+  +--+---------+
-     |    |    |   |          |  |            |
-    PDF  QUIZ FLASHCARD   PREDICTOR BOOKS   STUDY MUSIC
-     |    |    |   |          |  |            |
-     +----+----+   +----------+  +------------+
-          |            |
-          v            v
-      LEARNING      PROGRESS
-      MATERIALS     TRACKER
-                       |
-                       v
-                  FOCUS TIMER
-                       |
-                       v
-                BETTER STUDY
-                 EXPERIENCE
+                   STUDYSPARK AI
+                        |
+           +------------+------------+
+           |            |            |
+           v            v            v
+       AI LEARNING  PRODUCTIVITY  DISCOVERY
+           |            |            |
+      +----+----+   +---+------+  +--+---------+
+      |    |    |   |          |  |            |
+     PDF  QUIZ FLASHCARD   PREDICTOR BOOKS   STUDY MUSIC
+      |    |    |   |          |  |            |
+      +----+----+   +----------+  +------------+
+           |            |
+           v            v
+       LEARNING      PROGRESS
+       MATERIALS     TRACKER
+                        |
+                        v
+                   FOCUS TIMER
+                        |
+                        v
+                 BETTER STUDY
+                  EXPERIENCE
 ```
 
 StudySpark connects learning activities, productivity management, and progress tracking in one consistent environment.
 
 ---
 
-## 04 / TECHNOLOGY STACK
+## 🛠️ 04 / TECHNOLOGY STACK
 
 StudySpark AI combines modern frontend technologies, Python-based backend development, machine learning, and external API integrations.
 
-### Frontend
+### 🌐 Frontend
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=react,typescript,vite,css](https://skillicons.dev/icons?i=react,typescript,vite,css)"/> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,typescript,vite,css"/>
+</p>
 
 - React
 - TypeScript
 - Vite
 - CSS
 
-### Backend
+### ⚙️ Backend
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,flask](https://skillicons.dev/icons?i=python,flask)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,flask"/>
+</p>
 
 - Python
 - Flask
-- REST API integration
+- REST API Integration
 - JWT Authentication
 
-### AI & Machine Learning
+### 🤖 AI & Machine Learning
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Groq-000000?style=for-the-badge](https://img.shields.io/badge/Groq-000000?style=for-the-badge)"/> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Groq-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+</p>
 
 - Scikit-Learn
 - Groq API
 - Machine Learning
 - Productivity Prediction
-- AI-assisted content generation
+- AI-Assisted Content Generation
 
-### Database
+### 🗄️ Database
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=sqlite](https://skillicons.dev/icons?i=sqlite)"/> \</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=sqlite"/>
+</p>
 
 - SQLite
 - SQLAlchemy
 
-### External Integrations
+### 🔗 External Integrations
 
 - Spotify Web API
 - Spotify Web Playback SDK
 - iTunes Search API
 
-### Developer Tools
+### 💻 Developer Tools
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)"/>
-\</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker"/>
+</p>
 
 ---
 
-## 05 / PROJECT ARCHITECTURE
+## 🏗️ 05 / PROJECT ARCHITECTURE
 
 ```text
 Study-Spark-AI/
@@ -203,7 +221,7 @@ Study-Spark-AI/
 
 ---
 
-## 06 / PROGRESS TRACKER MODULE
+## 📈 06 / PROGRESS TRACKER MODULE
 
 The Progress Tracker is integrated into the StudySpark workspace as a dedicated navigation module.
 
@@ -232,7 +250,7 @@ The local tracker database is created automatically when the backend initializes
 
 ---
 
-## 07 / GETTING STARTED
+## ⚡ 07 / GETTING STARTED
 
 Follow these instructions to run StudySpark AI locally.
 
@@ -316,7 +334,7 @@ Open the local URL displayed by Vite in your browser.
 
 ---
 
-## 08 / SECURITY & CONFIGURATION
+## 🔐 08 / SECURITY & CONFIGURATION
 
 - Store sensitive API credentials in environment variables.
 - Never commit `.env` files or private API keys.
@@ -327,7 +345,7 @@ Open the local URL displayed by Vite in your browser.
 
 ---
 
-## 09 / FUTURE ENHANCEMENTS
+## 🔮 09 / FUTURE ENHANCEMENTS
 
 Areas for continued improvement include:
 
@@ -342,7 +360,7 @@ Areas for continued improvement include:
 
 ---
 
-## 10 / PROJECT OBJECTIVE
+## 💜 10 / PROJECT OBJECTIVE
 
 The objective of StudySpark AI is to explore how Artificial Intelligence, Machine Learning, and modern web technologies can improve the everyday learning experience of students.
 
@@ -352,16 +370,20 @@ By combining AI-assisted learning, personalized recommendations, productivity pr
 
 ---
 
-\<div align="center">
+<div align="center">
 
-## ✦ STUDYSPARK AI ✦
+# ✦ STUDYSPARK AI ✦
 
 ### Your Learning Space, Powered by AI.
 
 **Learn Something. Track Your Progress. Grow Every Day.**
 
-\<br/>
+<br/>
 
 *Built with curiosity, creativity, and a passion for smarter learning.* 💜
 
-\</div>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2&height=120&section=footer"/>
+
+</div>
