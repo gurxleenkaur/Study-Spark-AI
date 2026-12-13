@@ -1,121 +1,190 @@
-<div align="center">
-
 # ✦ StudySpark AI
 
-### `your learning space, powered by AI.`
+\<h3 align="center">Your Learning Space, Powered by AI.\</h3>
 
-An AI-powered study workspace designed to make learning more interactive, organized, and personalized.
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Poppins&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=750&lines=Learn+Smarter+with+AI;Track+Your+Learning+Progress;Stay+Focused+and+Productive;Discover+Books+and+Learning+Resources;Your+Personal+AI+Study+Companion](https://readme-typing-svg.demolab.com?font=Poppins\&size=22\&duration=3000\&pause=1000\&center=true\&vCenter=true\&width=750\&lines=Learn+Smarter+with+AI;Track+Your+Learning+Progress;Stay+Focused+and+Productive;Discover+Books+and+Learning+Resources;Your+Personal+AI+Study+Companion)"/> \</p>
 
-**Learn smarter. Stay organized. Track your progress.**
+\<p align="center">   \<img src="[https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge](https://img.shields.io/badge/Status-Active%20Development-22C55E?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Project-AI%20Powered-7C3AED?style=for-the-badge](https://img.shields.io/badge/Project-AI%20Powered-7C3AED?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Platform-Web%20Application-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Platform-Web%20Application-8A2BE2?style=for-the-badge)"/> \</p>
 
-<br/>
-</div>
-
----
-
-## `01` / THE IDEA
-
-Studying often means switching between notes, revision tools, quizzes, schedules, and productivity applications.
-
-**StudySpark AI brings essential study tools together in one workspace.**
-
-The project aims to combine AI-assisted learning with practical study-management features, helping students organize their learning materials, practise concepts, manage study sessions, and understand their progress.
-
-Rather than treating studying as just reading and memorizing, StudySpark focuses on a more interactive learning experience.
+\<p align="center">   \*\*Learn Smarter • Stay Organized • Track Progress • Achieve More\*\* \</p>
 
 ---
 
-## `02` / INSIDE THE WORKSPACE
+## 01 / THE IDEA
 
-### ◈ AI-Assisted Learning
+Studying often involves switching between multiple applications for notes, revision, quizzes, schedules, music, and productivity tracking.
 
-Get AI-generated learning assistance to help understand concepts and work with study materials.
+**StudySpark AI** brings these essential tools together in one intelligent learning and productivity workspace.
 
-### ◈ Study Materials
+It is an AI-powered student platform designed to make learning more interactive, personalized, organized, and productive.
 
-Organize learning resources and access study content through a dedicated workspace.
-
-### ◈ Quizzes
-
-Practise concepts through quizzes and use the results to identify areas that need more attention.
-
-### ◈ Flashcards
-
-Support active recall and revision with flashcard-based learning.
-
-### ◈ Personalized Recommendations
-
-Explore recommendations intended to make study sessions more relevant to your learning needs.
-
-### ◈ Progress Tracking
-
-Monitor study sessions, tasks, goals, and learning activity through a dedicated progress-tracking experience.
-
-### ◈ Study Music
-
-Access a dedicated music workspace designed to accompany focused study sessions, including music discovery and Spotify integration.
+From generating AI-assisted learning materials to tracking study sessions, discovering books, listening to study music, and predicting productivity, StudySpark AI provides students with a unified digital learning experience.
 
 ---
 
-## `03` / THE EXPERIENCE
+## 02 / INSIDE THE WORKSPACE
+
+### 🧠 AI-Powered Learning Assistant
+
+- Generate AI-powered summaries from study topics.
+- Create quizzes for interactive learning and self-assessment.
+- Generate flashcards for active recall and revision.
+- Upload PDF documents and generate learning resources.
+- Identify weak topics and areas requiring additional attention.
+
+### 📚 Study Materials
+
+- Access and organize study resources.
+- Work with learning materials in a dedicated workspace.
+- Make study content easier to access and manage.
+
+### 🎯 Productivity Predictor
+
+- Predict student productivity using machine learning.
+- Analyze daily study habits and lifestyle inputs.
+- Evaluate factors such as study hours, screen time, sleep, stress, social media usage, multitasking, and attendance.
+- Generate personalized productivity insights and recommendations.
+
+### 📊 Prediction History
+
+- Access previous productivity predictions.
+- Track historical prediction results.
+- Review earlier productivity assessments.
+
+### 📖 Book Recommendations
+
+- Discover books and educational resources.
+- Explore learning materials based on student interests.
+- Find relevant reading resources.
+
+### ⏱️ Progress Tracker
+
+- Track study sessions and daily learning activities.
+- Manage study tasks and goals.
+- Monitor study progress and productivity.
+- View weekly focus-performance analytics.
+- Set and manage weekly study goals.
+
+### 🍅 Focus Timer
+
+- Dedicated focus timer for study sessions.
+- Pomodoro-style study workflow.
+- Sound cues for focused sessions.
+- Support better time management and concentration.
+
+### 🎵 Study Music
+
+- Dedicated music workspace for study sessions.
+- Spotify integration for music discovery and playback.
+- iTunes Search API integration for additional music discovery.
+- Music experience designed to complement focused learning.
+
+### 👤 User Authentication
+
+- User registration and login.
+- JWT-based authentication.
+- Personalized learning and productivity workspace.
+
+---
+
+## 03 / THE LEARNING EXPERIENCE
 
 ```text
-       YOUR LEARNING MATERIALS
-                  │
-                  ▼
-       ┌─────────────────────┐
-       │   STUDYSPARK AI     │
-       │                     │
-       │  Learn & Understand │
-       │  Practise & Revise  │
-       │  Plan & Organize    │
-       └──────────┬──────────┘
-                  │
-         ┌────────┼────────┐
-         ▼        ▼        ▼
-      QUIZZES  FLASHCARDS  STUDY
-                          SESSIONS
-         │        │        │
-         └────────┼────────┘
-                  ▼
-          PROGRESS TRACKING
-                  │
-                  ▼
-        A MORE ORGANIZED WAY
-             TO LEARN
+                  STUDYSPARK AI
+                       |
+          +------------+------------+
+          |            |            |
+          v            v            v
+      AI LEARNING   PRODUCTIVITY   DISCOVERY
+          |            |            |
+     +----+----+   +---+------+  +--+---------+
+     |    |    |   |          |  |            |
+    PDF  QUIZ FLASHCARD   PREDICTOR BOOKS   STUDY MUSIC
+     |    |    |   |          |  |            |
+     +----+----+   +----------+  +------------+
+          |            |
+          v            v
+      LEARNING      PROGRESS
+      MATERIALS     TRACKER
+                       |
+                       v
+                  FOCUS TIMER
+                       |
+                       v
+                BETTER STUDY
+                 EXPERIENCE
 ```
 
-The goal is to connect learning activities with study organization and progress tracking in one consistent experience.
+StudySpark connects learning activities, productivity management, and progress tracking in one consistent environment.
 
 ---
 
-## `04` / TECHNOLOGY
+## 04 / TECHNOLOGY STACK
 
-StudySpark combines a web-based interface with a Python backend and AI integrations.
+StudySpark AI combines modern frontend technologies, Python-based backend development, machine learning, and external API integrations.
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Vite |
-| UI | CSS, React components |
-| Backend | Python, Flask |
-| AI integration | Groq API |
-| API communication | HTTP / REST-style endpoints |
-| Music integration | Spotify Web API and Web Playback SDK |
-| Additional music discovery | iTunes Search API |
-| Development | Git, GitHub, npm, Python virtual environments |
+### Frontend
 
-*The table describes the project's known technology stack; individual integrations may require environment configuration.*
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=react,typescript,vite,css](https://skillicons.dev/icons?i=react,typescript,vite,css)"/> \</p>
+
+- React
+- TypeScript
+- Vite
+- CSS
+
+### Backend
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,flask](https://skillicons.dev/icons?i=python,flask)"/>
+\</p>
+
+- Python
+- Flask
+- REST API integration
+- JWT Authentication
+
+### AI & Machine Learning
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Groq-000000?style=for-the-badge](https://img.shields.io/badge/Groq-000000?style=for-the-badge)"/> \</p>
+
+- Scikit-Learn
+- Groq API
+- Machine Learning
+- Productivity Prediction
+- AI-assisted content generation
+
+### Database
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=sqlite](https://skillicons.dev/icons?i=sqlite)"/> \</p>
+
+- SQLite
+- SQLAlchemy
+
+### External Integrations
+
+- Spotify Web API
+- Spotify Web Playback SDK
+- iTunes Search API
+
+### Developer Tools
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)"/>
+\</p>
 
 ---
 
-## `05` / PROJECT STRUCTURE
+## 05 / PROJECT ARCHITECTURE
 
 ```text
-Major-Project/
+Study-Spark-AI/
 │
 ├── backend/
 │   ├── main.py
 │   ├── requirements.txt
+│   ├── progress_tracker_routes.py
+│   ├── progress_tracker.db
+│   ├── studyspark_auth.db
 │   └── ...
 │
 ├── frontend/
@@ -130,171 +199,169 @@ Major-Project/
 └── README.md
 ```
 
-This is a simplified overview. The exact structure may differ from the current repository.
+*This is a simplified overview of the project structure. Additional files and modules are maintained in their respective directories.*
 
 ---
 
-## `06` / GETTING STARTED
+## 06 / PROGRESS TRACKER MODULE
+
+The Progress Tracker is integrated into the StudySpark workspace as a dedicated navigation module.
+
+### Key Features
+
+- Neon-glass productivity dashboard.
+- Weekly focus-performance visualizations.
+- Adjustable Pomodoro focus timer.
+- Sound cues for study sessions.
+- Study task creation, completion, and deletion.
+- Recent study session history.
+- Daily focus summary.
+- Configurable weekly study goals.
+
+### Database Integration
+
+The Progress Tracker uses a separate local SQLite database:
+
+`backend/progress_tracker.db`
+
+The existing Flask application registers `progress_tracker_routes.py` as a blueprint.
+
+Tracker data is maintained separately from the StudySpark authentication and prediction database.
+
+The local tracker database is created automatically when the backend initializes.
+
+---
+
+## 07 / GETTING STARTED
+
+Follow these instructions to run StudySpark AI locally.
 
 ### Prerequisites
-
-Install the following before running the application:
 
 - Python
 - Node.js and npm
 - Git
-- A Groq API key for AI functionality
-- Spotify developer credentials if using Spotify integration
+- Groq API credentials
+- Spotify developer credentials (for Spotify integration)
 
-### 1. Clone the repository
+### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/gurxleenkaur/Major-Project.git
-cd Major-Project
+git clone https://github.com/gurxleenkaur/Study-Spark-AI.git
+
+cd Study-Spark-AI
 ```
 
-### 2. Configure the backend
+### Step 2: Configure the Backend
 
-Create and activate a Python virtual environment.
+Create a Python virtual environment.
 
 **Windows:**
 
 ```powershell
 python -m venv .venv
+
 .\.venv\Scripts\Activate.ps1
 ```
 
-Install the backend dependencies:
+Navigate to the backend directory:
 
 ```powershell
 cd backend
+```
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
 ```
 
-Create a `.env` file in the backend directory and configure the required environment variables.
+Create a `.env` file in the backend directory and configure the required credentials.
 
-For example:
+Example:
 
 ```env
 GROQ_API_KEY=your_groq_api_key
 ```
 
-Make sure the backend reads the same environment-variable name and loads the `.env` file correctly.
+Add other integration credentials using the exact environment-variable names expected by your application.
 
-Start the backend:
+Start the Flask backend:
 
-```powershell
+```bash
 python -m flask --app main run --host 127.0.0.1 --port 5000 --debug
 ```
 
-The local backend should be available at:
+### Step 3: Configure the Frontend
 
-`http://127.0.0.1:5000`
-
-### 3. Configure the frontend
-
-Open a second terminal and navigate to the frontend directory:
+Open another terminal and navigate to the frontend directory:
 
 ```bash
 cd frontend
+```
+
+Install dependencies:
+
+```bash
 npm install
 ```
 
-Start the frontend:
+Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Vite will display the local development URL in your terminal, typically:
-
-`http://localhost:5173`
-
-Open that address in your browser.
-
-- GET / — health check
-- POST /api/study — summary, quiz, flashcards, and weak-topic recommendations
-- POST /api/upload-pdf — extracts selectable PDF text (10 MB maximum)
----
-
-## `07` / CONFIGURATION & SECURITY
-
-Some integrations require API keys or developer credentials.
-
-Keep the following in mind:
-
-- Store API keys in environment variables.
-- Never commit `.env` files containing real credentials.
-- Keep `.venv/`, `node_modules/`, build outputs, and local secrets out of Git.
-- Use a `.env.example` file to document the required variable names without exposing their values.
-- Configure frontend and backend URLs appropriately for deployment.
-- Validate authentication and authorization on the backend.
-- Never expose private API keys in frontend code.
+Open the local URL displayed by Vite in your browser.
 
 ---
 
-## `08` / DEVELOPMENT ROADMAP
+## 08 / SECURITY & CONFIGURATION
 
-StudySpark is an evolving project. Potential areas for continued development include:
-
-- Improving AI-assisted learning workflows.
-- Making quiz and flashcard generation more useful.
-- Expanding study progress analytics.
-- Improving task and study-session management.
-- Refining music recommendations and queue behaviour.
-- Improving authentication and application security.
-- Strengthening API reliability and error handling.
-- Enhancing accessibility and responsive design.
-- Improving deployment configuration and documentation.
+- Store sensitive API credentials in environment variables.
+- Never commit `.env` files or private API keys.
+- Keep `node_modules/` and virtual environments out of Git.
+- Configure frontend and backend URLs appropriately.
+- Validate authentication and authorization on backend endpoints.
+- Keep local database files out of public repositories when they contain personal information.
 
 ---
 
-## `09` / WHY THIS PROJECT?
+## 09 / FUTURE ENHANCEMENTS
 
-StudySpark explores how AI and software engineering can work together to improve everyday learning.
+Areas for continued improvement include:
 
-The project brings together frontend development, backend APIs, AI integrations, external services, and productivity-focused functionality.
-
-It also provides an opportunity to explore the practical challenges of building a complete application: integration, debugging, state management, configuration, and deployment.
-
-**The focus is not just on building individual features, but on making them work together as one application.**
+- Enhanced AI learning assistance.
+- More personalized book recommendations.
+- Improved productivity analytics.
+- Advanced study planning and goal management.
+- Additional focus and time-management features.
+- Enhanced music discovery and playback.
+- Improved accessibility and responsive design.
+- Better application performance and security.
 
 ---
 
-<div align="center">
+## 10 / PROJECT OBJECTIVE
 
-## BUILT TO MAKE STUDYING FEEL MORE ORGANIZED.
+The objective of StudySpark AI is to explore how Artificial Intelligence, Machine Learning, and modern web technologies can improve the everyday learning experience of students.
 
-**StudySpark AI**
+By combining AI-assisted learning, personalized recommendations, productivity prediction, progress tracking, and study management, the platform aims to make studying more organized and engaging.
 
-*Learn something. Build something. Improve something.*
+**One platform. Multiple learning tools. A smarter way to study.**
 
-<br/>
+---
 
+\<div align="center">
 
-</div>
+## ✦ STUDYSPARK AI ✦
 
-## Progress Tracker module (integrated)
+### Your Learning Space, Powered by AI.
 
-The LifeWise Progress Tracker is available as a separate *Progress Tracker* navigation tab immediately below *Prediction History*.
+**Learn Something. Track Your Progress. Grow Every Day.**
 
-### Included features
-- Neon-glass study dashboard and weekly focus-performance bars
-- Adjustable Pomodoro focus timer with sound cues
-- Study task creation, completion, and deletion
-- Recent study sessions, daily focus summary, and configurable weekly goal
+\<br/>
 
-### Backend
-The existing Flask application registers progress_tracker_routes.py as a blueprint. Tracker data uses a separate local SQLite database (backend/progress_tracker.db) and does not reuse or modify the StudySpark authentication/prediction database.
+*Built with curiosity, creativity, and a passion for smarter learning.* 💜
 
-### Run on Windows
-1. Start the backend using the existing backend environment and project instructions:
-   cd backend
-   python -m flask --app main run --host 127.0.0.1 --port 5000 --debug
-2. In a second terminal:
-   cd frontend
-   npm install
-   npm run dev
-3. Sign in to StudySpark and select *Progress Tracker* in the sidebar.
-
-The local tracker database is created automatically the first time the backend starts. Do not commit .env, local databases, virtual environments, or node_modules.
+\</div>
